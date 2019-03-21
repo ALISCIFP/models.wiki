@@ -1,6 +1,9 @@
 **MSCOCO — 1 million (vector) **
+
 CIDEr: 0.844
+
 Bleu_4: 0.095
+
 Bleu_3: 0.136
 Bleu_2: 0.209
 Bleu_1: 0.353
