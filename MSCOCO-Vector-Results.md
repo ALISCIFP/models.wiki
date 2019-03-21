@@ -1,4 +1,4 @@
-**MSCOCO — 1 million (vector) **
+# MSCOCO — 1 million (vector)
 
 CIDEr: 0.844
 
